@@ -30,7 +30,7 @@ int main() {
     float total, recebido, troco;
     float arrecadacao = 0;
 
-    printf("BEM-VINDO A PADARIA PAO DA VILA!\n");
+    printf("BEM-VINDO A PADARIA LUIZ FARINHAS!\n");
 
     printf("Digite seu nome: ");
     scanf("%49s", cliente);
